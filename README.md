@@ -15,13 +15,6 @@
 - path
 - Cupertino Icons
 
-## Cấu trúc thư mục
-
-Thư mục lib gồm có:
-- database_helper.dart: Quản lý cơ sở dữ liệu SQLite.
-- edit_profile_screen.dart: Giao diện chỉnh sửa hồ sơ.
-- main.dart: Giao diện hiển thị hồ sơ và khởi chạy ứng dụng.
-
 ## Hướng dẫn chạy ứng dụng
 
 1. Tải các thư viện cần thiết:
